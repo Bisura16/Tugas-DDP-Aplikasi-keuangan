@@ -6,6 +6,7 @@
         char x;
         int panjangString=0;
         int N;
+        printf("pantek amak kalian");
         for(;panjangString<30;panjangString++){
             scanf("%c", &x);
             if(x=='\n'){
